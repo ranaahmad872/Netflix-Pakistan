@@ -1,0 +1,439 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(assets/images/bg.jpg);
+    background-color: #e50914;
+    background-size: max(1200px, 100vw);
+    height: 644px;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.main .box {
+    height: 644px;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    opacity: 0.60;
+}
+
+nav {
+    max-width: 70vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+nav img {
+    color: red;
+    width: 180px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+    padding: 0 7px;
+
+}
+
+.hero {
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+}
+
+.hero> :nth-child(1) {
+    font-weight: bolder;
+    font-size: 57px;
+    text-align: center;
+    line-height: 70px;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+}
+
+.separation {
+    height: 3px;
+    background-color: #d21739;
+    position: relative;
+    z-index: 20;
+}
+
+
+
+
+
+.btn-red {
+    background-color: #e50914;
+    color: white;
+    padding: 16px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    font-weight: 400;
+    border: none;
+}
+
+.btn-red-sm {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-weight: 500;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.emails>div {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 5px;
+}
+
+.main input,
+.emails input {
+    padding: 18px 101px 18px 14px;
+    color: white;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+
+.Reasons {
+    font-size: 24px;
+    font-weight: 500;
+    color: white;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 60vw;
+    margin: 45px auto;
+    position: relative;
+    right: 230px;
+}
+
+.firstbox {
+    background-color: #1d1931;
+    width: 220px;
+    height: 180px;
+    margin: 20px;
+    padding: 55px;
+    border: none;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: all 1s ease-out;
+}
+
+.firstbox> :nth-child(1) {
+    font-size: 24px;
+    font-weight: 500;
+    color: white;
+    padding: 15px 0;
+
+}
+
+.firstbox> :nth-child(2) {
+    font-size: 16px;
+    font-weight: 400;
+    color:
+        rgba(255, 255, 255, 0.7);
+    padding: 12px;
+
+}
+
+.first {
+    display: flex;
+}
+
+/* faq h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 500;
+    color: red;
+} */
+
+.faq {
+    background: black;
+    color: white;
+    padding: 34px;
+}
+
+.faqbox svg {
+    filter: invert(1);
+}
+
+.faqbox {
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 24px;
+    max-width: 60vw;
+    margin: 34px auto;
+    cursor: pointer;
+    transition: all 1s ease-out;
+}
+
+
+.faqbox:hover {
+    background-color: #414141;
+    color: white;
+}
+
+.firstbox:hover {
+    background-color: #414141;
+    color: white;
+}
+
+footer {
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 60px;
+}
+
+footer .questions {
+    padding: 34px 0;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+
+.footer a {
+    font-size: 14px;
+    color: white;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+@media screen and (max-width: 1300px) {
+    nav {
+        max-width: 90vw;
+    }
+
+    .first {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .hero> :nth-child(3) {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .Reasons {
+        text-align: center;
+        font-size: 32px;
+        position: relative;
+        left: 0px;
+    }
+
+    footer {
+        max-width: 90vw;
+        padding: 75px 0;
+    }
+
+    .footer-item {
+        align-items: center;
+    }
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
+
+@media (min-width:2500px) and (max-width:4000px) {
+    .first {
+        justify-content: center;
+        justify-items: center;
+    }
+
+    .Reasons {
+        align-items: center;
+        font-size: 50px;
+        justify-content: center;
+        position: relative;
+        left: 0;
+    }
+
+    nav {
+        max-width: 70vw;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 120px;
+    }
+
+    .hero {
+        height: calc(100% - 120px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        color: white;
+        position: relative;
+        gap: 40px;
+        padding: 0 50px;
+    }
+
+    .hero> :nth-child(1) {
+        font-weight: bolder;
+        font-size: 95px;
+        text-align: center;
+        line-height: 70px;
+    }
+
+    .hero> :nth-child(2) {
+        font-weight: 500;
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .hero> :nth-child(3) {
+        font-weight: 400;
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .emails>div {
+        color: white;
+        text-align: center;
+        margin-top: 15px;
+        margin-bottom: 50px;
+        font-size: 30px;
+    }
+
+    .btn-red-sm {
+        background-color: #e50914;
+        color: white;
+        border: none;
+        padding: 22px;
+        font-weight: 500;
+        font-size: 29px;
+        border-radius: 20px;
+    }
+
+    nav img {
+        color: red;
+        width: 300px;
+        position: relative;
+        z-index: 10;
+    }
+
+    .main input,
+    .emails input {
+        padding: 22px 315px 22px 14px;
+        color: white;
+        font-size: 12px;
+        border-radius: 4px;
+        background-color: rgba(23, 23, 23, 0.7);
+        border: 1px solid rgba(246, 238, 238, 0.5);
+    }
+
+    .firstbox {
+        background-color: #1d1931;
+        width: 450px;
+        height: 200px;
+        margin: 70px;
+        padding: 70px;
+        border: none;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        transition: all 1s ease-out;
+    }
+
+    .firstbox> :nth-child(1) {
+    font-size: 40px;
+    font-weight: 500;
+    color: white;
+    padding: 15px 0;
+
+}
+
+.firstbox> :nth-child(2) {
+    font-size: 25px;
+    font-weight: 400;
+    color:
+        rgba(255, 255, 255, 0.7);
+    padding: 12px;
+
+}
+
+}
